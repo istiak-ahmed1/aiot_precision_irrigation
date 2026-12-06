@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering
+\caption{Rolling-origin predictive performance (mean over folds).}
+\label{tab:metrics}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & target & crps\_mean & rmse\_mean & brier\_mean & auc\_mean & coverage90\_mean \\
+\midrule
+fda & nutrient\_1d & 0.010 & 0.017 & -- & -- & 0.739 \\
+fda & nutrient\_stress\_7d & -- & -- & 0.000 & -- & -- \\
+fda & theta30\_2d & -- & -- & 0.236 & 0.811 & -- \\
+fda & theta\_1d & 0.005 & 0.008 & -- & -- & 0.725 \\
+ml\_hgb & nutrient\_1d & 0.010 & 0.017 & -- & -- & 0.870 \\
+ml\_hgb & nutrient\_stress\_7d & -- & -- & 0.000 & -- & -- \\
+ml\_hgb & theta30\_2d & -- & -- & 0.215 & 0.766 & -- \\
+ml\_hgb & theta\_1d & 0.006 & 0.011 & -- & -- & 0.826 \\
+persistence & nutrient\_1d & 0.034 & 0.058 & -- & -- & 0.841 \\
+persistence & nutrient\_stress\_7d & -- & -- & 0.000 & -- & -- \\
+persistence & theta30\_2d & -- & -- & 0.187 & 0.767 & -- \\
+persistence & theta\_1d & 0.009 & 0.017 & -- & -- & 0.899 \\
+stats\_arx & nutrient\_1d & 0.010 & 0.017 & -- & -- & 0.739 \\
+stats\_arx & nutrient\_stress\_7d & -- & -- & 0.000 & -- & -- \\
+stats\_arx & theta30\_2d & -- & -- & 0.241 & 0.817 & -- \\
+stats\_arx & theta\_1d & 0.005 & 0.009 & -- & -- & 0.667 \\
+\bottomrule
+\end{tabular}
+\end{table}

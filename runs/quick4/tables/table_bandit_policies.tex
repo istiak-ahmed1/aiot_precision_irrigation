@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Contextual-bandit policy comparison over paired plot-seasons.}
+\label{tab:bandit}
+\begin{tabular}{lrrrrr}
+\toprule
+policy & mean\_reward & se\_reward & total\_water\_mm & stress\_days & mean\_regret \\
+\midrule
+linucb & 1.226 & 0.150 & 134.667 & 21.000 & 0.125 \\
+rule\_based & 1.107 & 0.081 & 336.667 & 29.000 & 0.266 \\
+epsilon\_greedy & 1.089 & 0.175 & 152.000 & 33.333 & 0.220 \\
+thompson & 1.073 & 0.068 & 358.000 & 32.167 & 0.213 \\
+random & 0.935 & 0.061 & 380.000 & 48.167 & 0.274 \\
+calendar & 0.624 & 0.069 & 284.000 & 85.500 & 0.332 \\
+\bottomrule
+\end{tabular}
+\end{table}

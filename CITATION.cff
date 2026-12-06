@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying manuscript, please cite it as below."
+title: "AIoT Precision Irrigation and Fertigation for Smallholder Capsicum and Summer Tomato"
+abstract: >-
+  Reproducible simulation, forecasting, model-comparison and safety-shielded contextual-bandit
+  stack for daily drip irrigation and fertigation decisions in smallholder vegetable production.
+authors:
+  - family-names: "PARTNER AIoT Team"
+    name: "PARTNER AIoT Team"
+version: 0.1.0
+date-released: 2026-11-29
+license: "Research use within the PARTNER project"
+keywords:
+  - precision irrigation
+  - fertigation
+  - contextual bandit
+  - probabilistic forecasting
+  - functional data analysis
+  - capsicum
+  - summer tomato
+  - smallholder

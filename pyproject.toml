@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aiot-precision-irrigation"
+version = "0.1.0"
+description = "AIoT predictive irrigation and fertigation research/deployment stack for smallholder capsicum and summer tomato"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "scikit-learn>=1.3",
+  "statsmodels>=0.14",
+  "matplotlib>=3.7",
+  "PyYAML>=6.0"
+]
+
+[project.optional-dependencies]
+dl = ["torch>=2.2"]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+aiot = "aiot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,15 @@
+from pathlib import Path
+p = Path('src/aiot/simulation.py')
+t = p.read_text(encoding='utf-8')
+t = t.replace('uptake_scale = 0.0280 * demand', 'uptake_scale = 0.0400 * demand')
+t = t.replace('+ 0.028 * n_frac', '+ 0.025 * n_frac')
+t = t.replace('if nutrient < 0.28:\n        nfrac = 1.0\n    elif nutrient < 0.42:', 'if nutrient < 0.30:\n        nfrac = 1.0\n    elif nutrient < 0.45:')
+p.write_text(t, encoding='utf-8')
+
+c = Path('config/simulation.yaml')
+s = c.read_text(encoding='utf-8')
+s = s.replace('initial_nutrient: 0.72', 'initial_nutrient: 0.62')
+s = s.replace('initial_nutrient: 0.68', 'initial_nutrient: 0.58')
+s = s.replace('initial_nutrient: 0.75', 'initial_nutrient: 0.65')
+c.write_text(s, encoding='utf-8')
+print('patched')

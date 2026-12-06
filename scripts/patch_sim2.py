@@ -1,0 +1,12 @@
+from pathlib import Path
+p = Path('src/aiot/simulation.py')
+t = p.read_text(encoding='utf-8')
+t = t.replace('uptake_scale = 0.0185 * demand', 'uptake_scale = 0.0280 * demand')
+t = t.replace('+ 0.030 * n_frac', '+ 0.028 * n_frac')
+t = t.replace('- 0.0085 * demand * self.p_idx', '- 0.0120 * demand * self.p_idx')
+t = t.replace('+ 0.020 * p_frac', '+ 0.018 * p_frac')
+t = t.replace('- 0.0110 * demand * self.k_idx', '- 0.0150 * demand * self.k_idx')
+t = t.replace('+ 0.024 * k_frac', '+ 0.022 * k_frac')
+t = t.replace('if nutrient < 0.30:\n        nfrac = 1.0\n    elif nutrient < 0.45:', 'if nutrient < 0.28:\n        nfrac = 1.0\n    elif nutrient < 0.42:')
+p.write_text(t, encoding='utf-8')
+print('patched')

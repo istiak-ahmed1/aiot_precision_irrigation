@@ -1,0 +1,17 @@
+{
+  "project": {
+    "name": "AIoT Precision Irrigation",
+    "version": "0.1.0",
+    "random_seed": 20261129
+  },
+  "created": "2026-11-29T21:52:31",
+  "python": "3.13.12",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "stages": {
+    "n_rows": 7830,
+    "selected_model": "dl_lstm",
+    "runtime_seconds": 432.0
+  }
+}

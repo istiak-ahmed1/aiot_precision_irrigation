@@ -1,0 +1,24 @@
+{
+  "selected_model": "ensemble",
+  "fitted_name": "ensemble",
+  "composite_rank": 1.6111111111111112,
+  "folds": 1,
+  "n_folds": 4,
+  "model_names": [
+    "persistence",
+    "stats_arx",
+    "fda",
+    "ml_hgb",
+    "dl_lstm",
+    "ensemble"
+  ],
+  "fitted_names": {
+    "persistence": "persistence",
+    "stats_arx": "stats_arx",
+    "fda": "fda",
+    "ml_hgb": "ml_hgb",
+    "dl_lstm": "dl_mlp_fallback",
+    "ensemble": "ensemble"
+  },
+  "primary_metric": "crps"
+}

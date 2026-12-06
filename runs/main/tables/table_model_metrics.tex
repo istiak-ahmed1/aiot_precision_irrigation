@@ -1,0 +1,35 @@
+\begin{table}[htbp]
+\centering
+\caption{Rolling-origin predictive performance (mean over folds).}
+\label{tab:metrics}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & target & crps\_mean & rmse\_mean & brier\_mean & auc\_mean & coverage90\_mean \\
+\midrule
+dl\_lstm & nutrient\_1d & 0.008 & 0.014 & -- & -- & 0.689 \\
+dl\_lstm & nutrient\_stress\_7d & -- & -- & 0.126 & 0.866 & -- \\
+dl\_lstm & theta30\_2d & -- & -- & 0.101 & 0.850 & -- \\
+dl\_lstm & theta\_1d & 0.005 & 0.009 & -- & -- & 0.705 \\
+ensemble & nutrient\_1d & 0.007 & 0.012 & -- & -- & 0.887 \\
+ensemble & nutrient\_stress\_7d & -- & -- & 0.074 & 0.923 & -- \\
+ensemble & theta30\_2d & -- & -- & 0.099 & 0.856 & -- \\
+ensemble & theta\_1d & 0.004 & 0.008 & -- & -- & 0.892 \\
+fda & nutrient\_1d & 0.007 & 0.013 & -- & -- & 0.908 \\
+fda & nutrient\_stress\_7d & -- & -- & 0.083 & 0.921 & -- \\
+fda & theta30\_2d & -- & -- & 0.110 & 0.847 & -- \\
+fda & theta\_1d & 0.005 & 0.009 & -- & -- & 0.881 \\
+ml\_hgb & nutrient\_1d & 0.007 & 0.012 & -- & -- & 0.752 \\
+ml\_hgb & nutrient\_stress\_7d & -- & -- & 0.075 & 0.912 & -- \\
+ml\_hgb & theta30\_2d & -- & -- & 0.096 & 0.853 & -- \\
+ml\_hgb & theta\_1d & 0.004 & 0.008 & -- & -- & 0.846 \\
+persistence & nutrient\_1d & 0.027 & 0.048 & -- & -- & 0.879 \\
+persistence & nutrient\_stress\_7d & -- & -- & 0.189 & 0.609 & -- \\
+persistence & theta30\_2d & -- & -- & 0.147 & 0.680 & -- \\
+persistence & theta\_1d & 0.009 & 0.016 & -- & -- & 0.898 \\
+stats\_arx & nutrient\_1d & 0.007 & 0.013 & -- & -- & 0.906 \\
+stats\_arx & nutrient\_stress\_7d & -- & -- & 0.083 & 0.922 & -- \\
+stats\_arx & theta30\_2d & -- & -- & 0.110 & 0.847 & -- \\
+stats\_arx & theta\_1d & 0.005 & 0.009 & -- & -- & 0.880 \\
+\bottomrule
+\end{tabular}
+\end{table}

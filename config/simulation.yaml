@@ -1,0 +1,123 @@
+project:
+  name: AIoT Precision Irrigation
+  version: 0.1.0
+  random_seed: 20261129
+
+simulation:
+  seeds: [11, 23, 37]
+  sites:
+    - id: gazipur
+      name: Gazipur
+      field_capacity: 0.30
+      wilting_point: 0.14
+      saturation: 0.46
+      initial_moisture: 0.27
+      initial_nutrient: 0.62
+    - id: bogura
+      name: Bogura
+      field_capacity: 0.28
+      wilting_point: 0.12
+      saturation: 0.44
+      initial_moisture: 0.25
+      initial_nutrient: 0.58
+    - id: jashore
+      name: Jashore
+      field_capacity: 0.32
+      wilting_point: 0.15
+      saturation: 0.48
+      initial_moisture: 0.29
+      initial_nutrient: 0.65
+  plots_per_site: 3
+  seasons:
+    - id: capsicum_2023
+      crop: capsicum
+      start: 2023-10-15
+      days: 150
+    - id: tomato_2024
+      crop: summer_tomato
+      start: 2024-02-01
+      days: 140
+    - id: capsicum_2024
+      crop: capsicum
+      start: 2024-10-15
+      days: 150
+    - id: tomato_2025
+      crop: summer_tomato
+      start: 2025-02-01
+      days: 140
+    - id: capsicum_2025
+      crop: capsicum
+      start: 2025-10-15
+      days: 150
+    - id: tomato_2026
+      crop: summer_tomato
+      start: 2026-02-01
+      days: 140
+  weather:
+    et0_base_mm: 4.2
+    et0_seasonal_amplitude_mm: 1.2
+    et0_ar1: 0.55
+    et0_noise_sd: 0.55
+    rain_wet_prob_monsoon: 0.42
+    rain_wet_prob_dry: 0.10
+    rain_mean_mm: 9.0
+    rain_shape: 1.4
+    temperature_base_c: 26.0
+    temperature_amplitude_c: 5.5
+    humidity_base_pct: 72.0
+  sensor:
+    moisture_bias_sd: 0.006
+    moisture_noise_sd: 0.009
+    nutrient_bias_sd: 0.025
+    nutrient_noise_sd: 0.035
+    ec_noise_sd: 0.08
+    ph_noise_sd: 0.08
+    missing_rate: 0.02
+    forecast_et0_noise_sd: 0.18
+    forecast_rain_noise_sd: 0.45
+  management:
+    irrigation_options_mm: [0.0, 4.0, 8.0, 12.0]
+    nutrient_options_frac: [0.0, 0.5, 1.0]
+    max_weekly_water_mm: 70.0
+    max_weekly_nutrient_frac: 5.0
+    behavior_exploration: 0.22
+    rescue_probability: 0.08
+
+model_selection:
+  features:
+    lags: [1, 2, 3, 7]
+    rolling_windows: [3, 7, 14]
+    sequence_length: 14
+  folds:
+    n_folds: 4
+    validation_days: 30
+    gap_days: 7
+  models:
+    - persistence
+    - stats_arx
+    - fda
+    - ml_hgb
+    - dl_lstm
+    - ensemble
+  primary_metric: crps
+  random_seed: 20261129
+  n_bootstrap: 500
+  alpha_dm: 0.05
+
+bandit:
+  alpha: 0.35
+  prior_variance: 1.0
+  noise_variance: 0.15
+  max_weekly_water_mm: 70.0
+  max_weekly_nutrient_frac: 5.0
+  safety:
+    field_capacity_buffer: 0.02
+    rain_skip_threshold_mm: 8.0
+    severe_stress_threshold: 0.80
+    nutrient_sufficiency_threshold: 0.80
+  reward:
+    adequacy_weight: 1.0
+    water_saving_weight: 0.30
+    nutrient_saving_weight: 0.20
+    cost_weight: 0.20
+    stress_penalty: 0.80

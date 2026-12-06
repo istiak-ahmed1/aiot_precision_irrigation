@@ -1,0 +1,78 @@
+{
+  "seed": 11,
+  "n_rows": 150,
+  "n_plots": 1,
+  "n_seasons": 1,
+  "date_min": "2023-10-15",
+  "date_max": "2024-03-12",
+  "event_theta30_2d_rate": 0.34965034965034963,
+  "event_nutrient_stress_7d_rate": 0.22377622377622378,
+  "config": {
+    "seeds": [
+      11,
+      23,
+      37
+    ],
+    "sites": [
+      {
+        "id": "gazipur",
+        "name": "Gazipur",
+        "field_capacity": 0.3,
+        "wilting_point": 0.14,
+        "saturation": 0.46,
+        "initial_moisture": 0.27,
+        "initial_nutrient": 0.62
+      }
+    ],
+    "plots_per_site": 1,
+    "seasons": [
+      {
+        "id": "capsicum_2023",
+        "crop": "capsicum",
+        "start": "2023-10-15",
+        "days": 150
+      }
+    ],
+    "weather": {
+      "et0_base_mm": 4.2,
+      "et0_seasonal_amplitude_mm": 1.2,
+      "et0_ar1": 0.55,
+      "et0_noise_sd": 0.55,
+      "rain_wet_prob_monsoon": 0.42,
+      "rain_wet_prob_dry": 0.1,
+      "rain_mean_mm": 9.0,
+      "rain_shape": 1.4,
+      "temperature_base_c": 26.0,
+      "temperature_amplitude_c": 5.5,
+      "humidity_base_pct": 72.0
+    },
+    "sensor": {
+      "moisture_bias_sd": 0.006,
+      "moisture_noise_sd": 0.009,
+      "nutrient_bias_sd": 0.025,
+      "nutrient_noise_sd": 0.035,
+      "ec_noise_sd": 0.08,
+      "ph_noise_sd": 0.08,
+      "missing_rate": 0.02,
+      "forecast_et0_noise_sd": 0.18,
+      "forecast_rain_noise_sd": 0.45
+    },
+    "management": {
+      "irrigation_options_mm": [
+        0.0,
+        4.0,
+        8.0,
+        12.0
+      ],
+      "nutrient_options_frac": [
+        0.0,
+        0.5,
+        1.0
+      ],
+      "max_weekly_water_mm": 70.0,
+      "max_weekly_nutrient_frac": 2.5,
+      "behavior_exploration": 0.22,
+      "rescue_probability": 0.08
+    }
+  }
+}

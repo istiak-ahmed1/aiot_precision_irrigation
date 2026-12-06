@@ -1,0 +1,32 @@
+{
+  "rows": 870,
+  "columns": 42,
+  "missing_required_columns": [],
+  "duplicate_rows": 0,
+  "date_min": "2023-10-15",
+  "date_max": "2024-06-19",
+  "n_sites": 3,
+  "n_plots": 3,
+  "n_seasons": 2,
+  "sensor_missing_rate": {
+    "soil_moisture": 0.021839080459770115,
+    "nutrient_index": 0.01839080459770115,
+    "soil_ph": 0.02528735632183908
+  },
+  "target_missing_rate": {
+    "target_theta_1d": 0.04827586206896552,
+    "target_nutrient_1d": 0.04827586206896552,
+    "event_theta30_2d": 0.04827586206896552,
+    "event_nutrient_stress_7d": 0.04827586206896552
+  },
+  "out_of_range": {
+    "soil_moisture": 0,
+    "nutrient_index": 0,
+    "soil_ph": 0,
+    "humidity_pct": 0,
+    "rain_mm": 0
+  },
+  "ok": true,
+  "n_features": 112,
+  "fingerprint": "42d1cb638d431b98"
+}

@@ -1,0 +1,20 @@
+{
+  "selected_model": "fda",
+  "fitted_name": "fda",
+  "composite_rank": 1.0,
+  "folds": 1,
+  "n_folds": 1,
+  "model_names": [
+    "persistence",
+    "stats_arx",
+    "fda",
+    "ml_hgb"
+  ],
+  "fitted_names": {
+    "persistence": "persistence",
+    "stats_arx": "stats_arx",
+    "fda": "fda",
+    "ml_hgb": "ml_hgb"
+  },
+  "primary_metric": "crps"
+}

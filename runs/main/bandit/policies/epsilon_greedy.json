@@ -1,0 +1,55 @@
+{
+  "name": "epsilon_greedy",
+  "state": {
+    "counts": [
+      2481.0,
+      447.0,
+      1600.0,
+      33.0,
+      57.0,
+      23.0,
+      176.0,
+      78.0,
+      218.0,
+      39.0,
+      37.0,
+      31.0
+    ],
+    "means": [
+      1.1269649334945606,
+      0.3000671140939595,
+      1.1282500000000002,
+      1.024848484848485,
+      0.31771929824561396,
+      0.837391304347826,
+      0.8402272727272727,
+      0.16999999999999993,
+      0.7989908256880733,
+      0.9366666666666663,
+      0.4275675675675676,
+      0.6145161290322579
+    ]
+  },
+  "metadata": {
+    "trained_plots": 2,
+    "split": "train"
+  },
+  "context_names": [
+    "bias",
+    "theta",
+    "moisture_deficit",
+    "nutrient",
+    "nutrient_deficit",
+    "season_progress",
+    "stage",
+    "rain_forecast_1d",
+    "et0_forecast_1d",
+    "water_balance_7d",
+    "p_theta30",
+    "p_nutrient_stress",
+    "p_theta30_x_deficit",
+    "crop_tomato",
+    "days_since_irrigation",
+    "weekly_water_used"
+  ]
+}
